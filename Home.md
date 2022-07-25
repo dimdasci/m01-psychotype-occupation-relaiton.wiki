@@ -42,4 +42,19 @@ KPMI проводит опрос респондента для построен�
 - рассчитанный психотип;
 - 4 дихотомии психотипа.
 
+# Основные этапы
+
+В рамках проекта мы 
+1. выполнили [исследовательский анализ данных и их предобработку](https://github.com/dimdasci/m01-psychotype-occupation-relaiton/blob/main/notebooks/eda.ipynb);
+1. изучили возможности [сопоставления ответов со значениями справочника по косинусной схожести](https://github.com/dimdasci/m01-psychotype-occupation-relaiton/blob/main/notebooks/profession_visual_analysis.ipynb), сравнив две предобученных модели архитектуры [fasstext](https://fasttext.cc);
+1. составили [словарь аббревиатур](https://github.com/dimdasci/m01-psychotype-occupation-relaiton/blob/main/datasets/external/abbreviation.csv), встречающихся в профессиях;
+1. [разработали словарь](https://github.com/dimdasci/m01-psychotype-occupation-relaiton/blob/main/notebooks/create_dictionary.ipynb) для модуля исправления опечаток [symspellpy](https://symspellpy.readthedocs.io/en/latest/#) на основе справочников профессий [hh.ru](https://dev.hh.ru) и общероссийского классификатора занятий [ОК 010-2014 (МСКЗ-08)](https://data.mos.ru/classifier/7710168515-obshcherossiyskiy-klassifikator-zanyatiy?pageNumber=58&versionNumber=1&releaseNumber=1), который является русскоязычной версии европейского справочника [ISCO08](https://esco.ec.europa.eu/en/classification/occupation_main);
+1. разработали [целевой справочник профессий](https://github.com/dimdasci/m01-psychotype-occupation-relaiton/blob/main/datasets/processed/professions.csv) на основе профессиональных ролей hh.ru;
+1. разработали [модуль препроцессинга текста](https://github.com/dimdasci/m01-psychotype-occupation-relaiton/blob/main/src/data/preprocess.py);
+1. разработали [утилиту анализа ответов](https://github.com/dimdasci/m01-psychotype-occupation-relaiton/blob/main/src/data/analyse_answers.py) и выделения признаков для бинарной классификации;
+1. на основе [анализа признаков ответов](https://github.com/dimdasci/m01-psychotype-occupation-relaiton/blob/main/notebooks/answers_analysis.ipynb) выявили правила классификации ответа "профессия" / "не профессия";
+1. выполнили [сопоставление ответов со значениями из целевого справочника](https://github.com/dimdasci/m01-psychotype-occupation-relaiton/blob/main/notebooks/answers_classification.ipynb) комбинированным методом: rule based + cosine similarity. 
+
+
+
 # Результаты
