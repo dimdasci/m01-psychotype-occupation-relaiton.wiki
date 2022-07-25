@@ -80,4 +80,5 @@ KPMI проводит опрос респондента для построен�
 
 ## Мульти-классовая классификация
 
-![Сравнение способов мультиклассовой-классификации](https://github.com/dimdasci/m01-psychotype-occupation-relaiton/blob/6fd8a51b4d682bf4a5b4e2b739e53dae250cdef0/reports/answers_matching.png)
+
+![Сравнение способов мультиклассовой-классификации](https://github.com/dimdasci/m01-psychotype-occupation-relaiton/blob/main/reports/answers_matching.png)
